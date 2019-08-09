@@ -22,3 +22,9 @@ public class ExampleFormatter extends MatchFormatter<Duration> {
 
 # Presets
 
+Contained within ``presets/matchformatters`` one may find preset ``MatchFormatters``:
+
+- ``DoNothingMatchFormatter`` - Simply passes through the input Match without any modification, i.e returns a Match which is the same as the input Match.
+- ``TeamStatsMatchFormatter`` - Formats an input ``Match`` into a ``Teams`` object, which stores two Orianna core ``Team`` objects for both the red and blue team of the input ``Match``.
+- ``EloMatchFormatter`` - Formats an input ``Match`` into a ``MatchEloData`` object, which stores the Orianna core ``Match`` object itself and an associated ``Rank`` with it. Such ``Rank`` is obtained from a ``MatchEloEstimator`` - find further information in the ``Estimators`` section of this wiki.
+- ``StringMatchFormatter`` - Utilises an inner ``Formatter`` that formats ``Matches`` into any object, and then utilises Gson to serialise the obtained object into a ``String``.

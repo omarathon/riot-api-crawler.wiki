@@ -14,7 +14,7 @@ One may define their own ``Filter`` by implementing its ``filter`` method, predi
 
 Since ``SummonerFilter`` and ``MatchFilter`` both **only** have their ``filter`` method unimplemented, it's the only method one must implement to obtain a fully functioning filter.
 
-# Example
+## Examples
 
 Below is an example for constructing your own SummonerFilter:
 

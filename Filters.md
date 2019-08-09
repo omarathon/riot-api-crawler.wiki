@@ -6,7 +6,7 @@ There are two main filters:
 - ``SummonerFilter`` - Filters an Orianna core ``Summoner`` object.
 - ``MatchFilter`` - Filters an Orianna core ``Match`` object.
 
-Both ``SummonerFilter``s and ``MatchFilter``s are ``GhostFilters``. A ``GhostFilter`` is a ``MemorisingFilter``, which overrides the ``MemorisingFilter``'s ``apply`` method to firstly check whether the incoming ``GhostObject`` exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
+Both ``SummonerFilters`` and ``MatchFilters`` are ``GhostFilters``. A ``GhostFilter`` is a ``MemorisingFilter``, which overrides the ``MemorisingFilter's`` ``apply`` method to firstly check whether the incoming ``GhostObject`` exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
 
 # Usage
 
@@ -38,12 +38,12 @@ public class ExampleFilter extends MatchFilter {
 
 # Presets
 
-Contained within ``presets/summonerfilters`` and ``presets/matchfilters``, one may find preset ``SummonerFilter``s and ``MatchFilter``s.
+Contained within ``presets/summonerfilters`` and ``presets/matchfilters``, one may find preset ``SummonerFilters`` and ``MatchFilters``.
 
 ## Preset SummonerFilters
 - ``AllowAllSummonerFilter`` - simply returns true in the predicate for the SummonerFilter - accepts any input Summoner.
 - ``LevelSummonerFilter`` - accepts all Summoners that are level 30 and above, and rejects all Summoners below level 30.
-- ``EloSummonerFilter`` - predicates Summoners based upon whether their ``Rank`` obtained from a ``SummonerEloEstimator`` belongs to a set of input "allowed" ranks. If it does, the Summoner is accepted by the filter, otherwise it's rejected. Refer to Estimators wiki page for more information on ``SummonerEloEstimator``s.
+- ``EloSummonerFilter`` - predicates Summoners based upon whether their ``Rank`` obtained from a ``SummonerEloEstimator`` belongs to a set of input "allowed" ranks. If it does, the Summoner is accepted by the filter, otherwise it's rejected. Refer to Estimators wiki page for more information on ``SummonerEloEstimators``.
 
 
 

@@ -1,12 +1,12 @@
 # Overview
 
-Filters are essential to controlling the movement of the crawler through Matches and Summoners, as well as in restricting the data sent to the OutputHandler.
+Filters are essential to controlling the movement of the crawler through Matches and Summoners, as well as in restricting the data sent to an ``OutputHandler``.
 
 There are two main filters:
-- SummonerFilter - Filters an Orianna core Summoner object.
-- MatchFilter - Filters an Orianna core Match object.
+- ``SummonerFilter`` - Filters an Orianna core ``Summoner`` object.
+- ``MatchFilter`` - Filters an Orianna core ``Match`` object.
 
-Both SummonerFilters and MatchFilters are GhostFilters. A GhostFilter is a MemorisingFilter, which overrides the MemorisingFilter's ``apply`` method to firstly check whether the incoming GhostObject exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
+Both ``SummonerFilter``s and ``MatchFilter``s are ``GhostFilters``. A ``GhostFilter`` is a ``MemorisingFilter``, which overrides the ``MemorisingFilter``'s ``apply`` method to firstly check whether the incoming ``GhostObject`` exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
 
 # Usage
 
@@ -16,7 +16,7 @@ Since ``SummonerFilter`` and ``MatchFilter`` both **only** have their ``filter``
 
 ## Examples
 
-Below is an example for constructing your own SummonerFilter:
+Below is an example for constructing your own ``SummonerFilter``:
 
 ```java
 public class ExampleFilter extends SummonerFilter {
@@ -26,7 +26,7 @@ public class ExampleFilter extends SummonerFilter {
 }
 ```
 
-and similarly constructing your own MatchFilter:
+and similarly constructing your own ``MatchFilter``:
 
 ```java
 public class ExampleFilter extends MatchFilter {

@@ -45,6 +45,13 @@ Contained within ``presets/summonerfilters`` and ``presets/matchfilters``, one m
 - ``LevelSummonerFilter`` - accepts all Summoners that are level 30 and above, and rejects all Summoners below level 30.
 - ``EloSummonerFilter`` - predicates Summoners based upon whether their ``Rank`` obtained from a ``SummonerEloEstimator`` belongs to a set of input "allowed" ranks. If it does, the Summoner is accepted by the filter, otherwise it's rejected. Refer to Estimators wiki page for more information on ``SummonerEloEstimators``.
 
+## Preset MatchFilters
+- ``AllowAllMatchFilter`` - simply returns true in the predicate for the MatchFilter - accepts any input Match.
+- ``GameDurationMatchFilter`` - accepts all Matches that are 20 mins or longer, and rejects any Match that has a duration less than 20 mins.
+- ``QueueMatchFilter`` - accepts only Matches that are of one of the accepted ``Queues``, with a given ``Set`` of allowed ``Queue`` objects for ``match.getQueue()`` to match with.
+- ``EloMatchFilter`` - Obtains the ``Rank`` of a Match based upon a given ``MatchEloEstimator`` (see the Estimators section of the wiki). Then, only accepts Matches that are of an accepted ``Rank``, where the accepted ``Ranks`` are given as a ``Set`` of ``Rank`` objects.
+
+
 
 
 

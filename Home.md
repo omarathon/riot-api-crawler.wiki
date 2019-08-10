@@ -10,7 +10,7 @@ The wiki begins with the stand-alone classes, and progressively leads to the lar
 
 Below is the current structure for the pages of the wiki:
 
-- [[**Filters**|Filters]]
+- **[[Filters|Filters]]**
 - Formatters
 - Handlers
 - Listeners

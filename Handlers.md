@@ -39,6 +39,7 @@ Handler<Teams> teamsHandler = new Handler<Teams>() {
                 // do something with the Team data...
             }
         };
+
 FormattingOutputHandler<Teams> formattingOutputHandler = new FormattingOutputHandler<>(new TeamStatsMatchFormatter(), teamsHandler);
 ```
 

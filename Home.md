@@ -11,14 +11,14 @@ The wiki begins with the stand-alone classes, and progressively leads to the lar
 Below is the current structure for the pages of the wiki:
 
 - **[[Filters|Filters]]**
-- Formatters
-- Handlers
-- Listeners
-- Estimators
-- SummonerHistory
-- CrawlerConfig
-- Caching
-- Crawler
+- **[[Formatters|Formatters]]**
+- **[[Handlers|Handlers]]**
+- **[[Listeners|Listeners]]**
+- **[[Estimators|Estimators]]**
+- **[[SummonerHistory|SummonerHistory]]**
+- **[[CrawlerConfig|CrawlerConfig]]**
+- **[[Caching|Caching]]**
+- **[[Crawler|Crawler]**
 
 # Further Support
 

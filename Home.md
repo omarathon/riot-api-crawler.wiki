@@ -18,7 +18,7 @@ Below is the current structure for the pages of the wiki:
 - **[[SummonerHistory|SummonerHistory]]**
 - **[[CrawlerConfig|CrawlerConfig]]**
 - **[[Caching|Caching]]**
-- **[[Crawler|Crawler]**
+- **[[Crawler|Crawler]]**
 
 # Further Support
 

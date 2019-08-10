@@ -43,5 +43,12 @@ Handler<Teams> teamsHandler = new Handler<Teams>() {
 FormattingOutputHandler<Teams> formattingOutputHandler = new FormattingOutputHandler<>(new TeamStatsMatchFormatter(), teamsHandler);
 ```
 
+It's important to note that since ``FilteringOutputHandlers`` and ``FormattingOutputHandlers`` are both ``OutputHandlers``, one may embed them within eachother to obtain filtering and formatting output handlers. If one requires this, firstly construct a ``FormattingOutputHandler`` as above, then construct a ``FilteringOutputHandler`` with its Factory, passing the ``FormattingOutputHandler`` into its ``get`` method.
+
 # Presets
+
+One may find the following preset OutputHandlers in ``presets/outputhandlers``. They can be extended into ``FormattingOutputHandlers`` or ``FilteringOutputHandlers``, as above.
+
+- ``PrintOutputHandler`` - uses a given ``StringMatchFormatter`` to format an input ``Match`` into a String, and then prints the result to System.out.
+- ``PostFirebaseOutputHandler`` - uses a given ``FirebaseDataMatchFormatter`` to format an input ``Match`` into a ``FirebaseData`` object. Such ``FirebaseData`` object stores the connection to the Firebase, the path in the Firebase to post the result, and the JSON String that shall be posted at the path in the Firebase. Obtaining the context from the ``FirebaseData`` object, the handler uses the connection to post the JSON String to the Google Firebase.
 

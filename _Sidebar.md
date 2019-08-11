@@ -1,0 +1,9 @@
+- **[[Filters|Filters]]** - controlling the movement of the crawler through Matches and Summoners, and restricting the data sent to OutputHandlers
+- **[[Formatters|Formatters]]** - transforming the input data to OutputHandlers
+- **[[Handlers|Handlers]]** - receiving and processing the output from the Crawler
+- **[[Listeners|Listeners]]** - listening to the events generated from the Crawler
+- **[[Estimators|Estimators]]** - producing estimate objects of type E from input objects of type T
+- **[[SummonerHistory|SummonerHistory]]** - managing the previously visited Summoners
+- **[[CrawlerConfig|CrawlerConfig]]** - managing the tools used by the Crawler that determine its movement through Matches and Summoners
+- **[[Caching|Caching]]** - memorising previous results such that they're not recomputed
+- **[[Crawler|Crawler]]** - the main class, crawling from an input Summoner in a depth-first fashion

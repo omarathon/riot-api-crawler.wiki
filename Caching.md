@@ -20,6 +20,6 @@ For example, constructing a ``CacheBuilder`` which causes all entries to expire 
 
 ```java
 CacheBuilder.newBuilder()
-                        .expireAfterWrite(3, TimeUnit.HOURS)
-                        .maximumSize(1000);
+   .expireAfterWrite(3, TimeUnit.HOURS)
+   .maximumSize(1000);
 ```

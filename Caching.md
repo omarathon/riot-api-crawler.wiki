@@ -23,3 +23,13 @@ CacheBuilder.newBuilder()
    .expireAfterWrite(3, TimeUnit.HOURS)
    .maximumSize(1000);
 ```
+
+# Defaults
+
+As said above, there are default implementations of caches for the three main classes which use them. Below lists the ``CacheBuilder`` properties for the default implementations in each of the three classes:
+
+| Class               | expireAfterWrite | maximumSize |
+|---------------------|------------------|-------------|
+| MemorisingFilter    | 3 hours          | 100,000     |
+| SummonerHistory     | 1 day            | 100,000     |
+| MemorisingEstimator | 3 hours          | 100,000     |

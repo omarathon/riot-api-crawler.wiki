@@ -32,6 +32,6 @@ One may asynchronously modify the ``CrawlerConfig``, ``OutputHandler`` or ``Craw
 
 # Example
 
-Please see [Example.java](https://github.com/omarathon/riot-api-crawler/blob/master/riotapicrawler/Example.java) to see an example of constructing and running a ``Crawler``.
+Please see [Example.java](../blob/master/riotapicrawler/Example.java) to see an example of constructing and running a ``Crawler``.
 
 

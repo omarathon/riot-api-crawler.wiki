@@ -22,7 +22,12 @@ It also has an internal ``Mode``, which stores its current state. The modes it c
 
 One may construct a ``Crawler`` by passing it instances of a ``CrawlerConfig`` and an ``OutputHandler``. The constructor takes a third optional parameter: a ``SummonerHistory``, which is set to a default "new" ``SummonerHistory`` wherein no ``Summoners`` have been visited, if the parameter isn't passed.
 
-Once constructed, one may call its ``run`` method with an input Summoner name and their Platform to begin a depth-first crawl from the input Summoner.
+**Before running the Crawler, one must set Orianna's Riot API key**. This can be done like so:
+```java
+Orianna.setRiotAPIKey("YOUR API KEY HERE");
+```
+
+One may call its ``run`` method with an input Summoner name and their Platform to begin a depth-first crawl from the input Summoner.
 
 Since it crawls on a new thread, one may asynchronously stop the crawl in a safe manner by calling ``stop``. This simply sets the ``Mode`` of the ``Crawler`` to IDLE.
 

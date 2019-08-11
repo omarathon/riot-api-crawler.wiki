@@ -1,6 +1,6 @@
 # Overview
 
-One may create their own ``CrawlerListener`` to listen to the updates generated from the ``Crawler`` in its operation. Each event has a void handler method which is called from the ``Crawler``, with its ``CrawlerListener`` instance.
+One may create their own ``CrawlerListener`` to listen to the events generated from the ``Crawler`` in its operation. Each event has a void handler method which is called from the ``Crawler``, with its ``CrawlerListener`` instance.
 
 # Events
 

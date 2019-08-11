@@ -1,6 +1,8 @@
 # Overview
 
-The ``SummonerHistory`` class manages the previously visited ``Summoners``. It utilises a cache, and memorises visited ``Summoners`` for by default *1 day*. One may set their own remember duration, or completely set their own properties for its inner cache, by utilising its constructor and passing their own ``SummonerHistory`` to their ``CrawlerConfig`` which is where it is stored. Also, one may export their ``SummonerHistory`` object entirely and resume a crawl operation with their previous cache by configuring their ``CrawlerConfig`` with the old ``SummonerHistory`` from the previous run. One may also access its inner ``LoadingCache``, where its contents may be exported if one wishes to save the state of the previous crawl run between offline runs.
+The ``SummonerHistory`` class manages the previously visited ``Summoners``. It utilises a cache, and memorises visited ``Summoners`` for by default *1 day*. We memorise the obtained ``MatchHistory`` for each visited ``Summoner``, such that when the ``Crawler`` is backtracking it does not have to re-obtain the ``MatchHistory``.
+
+One may set their own remember duration, or completely set their own properties for its inner cache, by utilising its constructor and passing their own ``SummonerHistory`` to their ``CrawlerConfig`` which is where it is stored. Also, one may export their ``SummonerHistory`` object entirely and resume a crawl operation with their previous cache by configuring their ``CrawlerConfig`` with the old ``SummonerHistory`` from the previous run. One may also access its inner ``LoadingCache``, where its contents may be exported if one wishes to save the state of the previous crawl run between offline runs.
 
 # Usage
 

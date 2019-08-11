@@ -1,6 +1,6 @@
 # Wiki
 
-Welcome to the Riot-API-Crawler Wiki! 
+Welcome to the **Riot-API-Crawler Wiki**! 
 
 Here you may find more information regarding the main classes in this Java project, brief examples of using them, and any preset implementations that are ready-to-use.
 

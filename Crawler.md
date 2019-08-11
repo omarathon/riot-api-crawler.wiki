@@ -4,4 +4,4 @@ This is the main class for the crawler. After one has constructed a ``Crawler``,
 
 Below is a flowchart showing the logistics behind the crawler's operation, beginning from when ``run`` is called with an input Summoner (their Summoner name and Platform are inputted):
 
-![](https://imgur.com/BvKHI9B)
+![](https://i.imgur.com/BvKHI9B.png)

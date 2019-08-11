@@ -27,7 +27,7 @@ One may construct a ``Crawler`` by passing it instances of a ``CrawlerConfig`` a
 Orianna.setRiotAPIKey("YOUR API KEY HERE");
 ```
 
-One may call its ``run`` method with an input Summoner name and their Platform to begin a depth-first crawl from the input Summoner.
+After setting Orianna's Riot API key, one may call its ``run`` method with an input Summoner name and their Platform to begin a depth-first crawl from the input Summoner.
 
 Since it crawls on a new thread, one may asynchronously stop the crawl in a safe manner by calling ``stop``. This simply sets the ``Mode`` of the ``Crawler`` to IDLE.
 

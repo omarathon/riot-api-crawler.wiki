@@ -46,10 +46,10 @@ Contained within [presets/summonerfilters](../blob/master/riotapicrawler/presets
 - [EloSummonerFilter](../blob/master/riotapicrawler/presets/summonerfilters/EloSummonerFilter.java) - predicates Summoners based upon whether their [Rank](../blob/master/riotapicrawler/presets/util/Rank.java) obtained from a [SummonerEloEstimator](../blob/master/riotapicrawler/presets/util/estimators/lib/SummonerEloEstimator) belongs to a [Set](https://docs.oracle.com/javase/7/docs/api/java/util/Set.html) of input "allowed" Ranks. If it does, the Summoner is accepted by the filter, otherwise it's rejected. Refer to [[Estimators Wiki Page|Estimators]] for more information on SummonerEloEstimators.
 
 ## Preset MatchFilters
-- ``AllowAllMatchFilter`` - simply returns true in the predicate for the MatchFilter - accepts any input Match.
-- ``GameDurationMatchFilter`` - accepts all Matches that are 20 mins or longer, and rejects any Match that has a duration less than 20 mins.
-- ``QueueMatchFilter`` - accepts only Matches that are of one of the accepted ``Queues``, with a given ``Set`` of allowed ``Queue`` objects for ``match.getQueue()`` to match with.
-- ``EloMatchFilter`` - Obtains the ``Rank`` of a Match based upon a given ``MatchEloEstimator`` (see the Estimators section of the wiki). Then, only accepts Matches that are of an accepted ``Rank``, where the accepted ``Ranks`` are given as a ``Set`` of ``Rank`` objects.
+- [AllowAllMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/AllowAllMatchFilter.java) - simply returns true in the predicate for the MatchFilter - accepts any input Match.
+- [GameDurationMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/GameDurationMatchFilter.java) - accepts all Matches that are 20 mins or longer, and rejects any Match that has a duration less than 20 mins.
+- [QueueMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/QueueMatchFilter.java) - accepts only Matches that are of one of the accepted ``Queues``, with a given ``Set`` of allowed ``Queue`` objects for ``match.getQueue()`` to match with.
+- [EloMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/EloMatchFilter.java) - Obtains the ``Rank`` of a Match based upon a given ``MatchEloEstimator`` (see the Estimators section of the wiki). Then, only accepts Matches that are of an accepted ``Rank``, where the accepted ``Ranks`` are given as a ``Set`` of ``Rank`` objects.
 
 
 

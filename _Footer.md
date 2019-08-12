@@ -1,7 +1,5 @@
 _Wiki written by Omar Tanner._
-
-[Orianna Documentation](https://github.com/meraki-analytics/orianna/tree/master/docs) | [Orianna Source Code](https://github.com/meraki-analytics/orianna/tree/master/orianna/src/main/java/com/merakianalytics/orianna)
-
 ---
-
+[Orianna Documentation](https://github.com/meraki-analytics/orianna/tree/master/docs) | [Orianna Source Code](https://github.com/meraki-analytics/orianna/tree/master/orianna/src/main/java/com/merakianalytics/orianna)
+---
 [[Wiki Home|Home]]

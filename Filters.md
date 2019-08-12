@@ -3,20 +3,20 @@
 Filters are essential to controlling the movement of the crawler through Matches and Summoners, as well as in restricting the data sent to an ``OutputHandler``.
 
 There are two main filters:
-- ``SummonerFilter`` - Filters an Orianna core ``Summoner`` object.
-- ``MatchFilter`` - Filters an Orianna core ``Match`` object.
+- [SummonerFilter](../blob/master/riotapicrawler/src/lib/filter/SummonerFilter.java) - Filters a [Summoner](https://github.com/meraki-analytics/orianna/blob/master/orianna/src/main/java/com/merakianalytics/orianna/types/core/summoner/Summoner.java).
+- [MatchFilter](../blob/master/riotapicrawler/src/lib/filter/MatchFilter.java) - Filters a [Match](https://github.com/meraki-analytics/orianna/blob/master/orianna/src/main/java/com/merakianalytics/orianna/types/core/match/Match.java).
 
-Both ``SummonerFilters`` and ``MatchFilters`` are ``GhostFilters``. A ``GhostFilter`` is a ``MemorisingFilter``, which overrides the ``MemorisingFilter's`` ``apply`` method to firstly check whether the incoming ``GhostObject`` exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
+Both SummonerFilters and MatchFilters are GhostFilters(../blob/master/riotapicrawler/src/lib/filter/GhostFilter.java). A GhostFilter is a [MemorisingFilter](../blob/master/riotapicrawler/src/lib/filter/MemorisingFilter.java), which overrides the MemorisingFilter's ``apply`` method to firstly check whether the incoming GhostObject exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
 
 # Usage
 
-One may define their own ``Filter`` by implementing its ``filter`` method, predicating the input object of the filter's type.
+One may define their own [Filter](../blob/master/riotapicrawler/src/lib/filter/Filter.java) by implementing its ``filter`` method, predicating the input object of the filter's type.
 
-Since ``SummonerFilter`` and ``MatchFilter`` both **only** have their ``filter`` method unimplemented, it's the only method one must implement to obtain a fully functioning filter.
+Since SummonerFilter and MatchFilter both **only** have their ``filter`` method unimplemented, it's the only method one must implement to obtain a fully functioning filter.
 
 ## Examples
 
-Below is an example for constructing your own ``SummonerFilter``:
+Below is an example for constructing your own SummonerFilter:
 
 ```java
 public class ExampleFilter extends SummonerFilter {
@@ -26,7 +26,7 @@ public class ExampleFilter extends SummonerFilter {
 }
 ```
 
-and similarly constructing your own ``MatchFilter``:
+and similarly constructing your own MatchFilter:
 
 ```java
 public class ExampleFilter extends MatchFilter {
@@ -38,12 +38,12 @@ public class ExampleFilter extends MatchFilter {
 
 # Presets
 
-Contained within ``presets/summonerfilters`` and ``presets/matchfilters``, one may find preset ``SummonerFilters`` and ``MatchFilters``.
+Contained within [presets/summonerfilters](../blob/master/riotapicrawler/presets/summonerfilters) and [presets/matchfilters](../blob/master/riotapicrawler/presets/matchfilters), one may find preset SummonerFilters and MatchFilters.
 
 ## Preset SummonerFilters
-- ``AllowAllSummonerFilter`` - simply returns true in the predicate for the SummonerFilter - accepts any input Summoner.
-- ``LevelSummonerFilter`` - accepts all Summoners that are level 30 and above, and rejects all Summoners below level 30.
-- ``EloSummonerFilter`` - predicates Summoners based upon whether their ``Rank`` obtained from a ``SummonerEloEstimator`` belongs to a set of input "allowed" ranks. If it does, the Summoner is accepted by the filter, otherwise it's rejected. Refer to Estimators wiki page for more information on ``SummonerEloEstimators``.
+- [AllowAllSummonerFilter](../blob/master/riotapicrawler/presets/summonerfilters/AllowAllSummonerFilter.java) - simply returns true in the predicate for the SummonerFilter - accepts any input Summoner.
+- [LevelSummonerFilter](../blob/master/riotapicrawler/presets/summonerfilters/LevelSummonerFilter.java) - accepts all Summoners that are level 30 and above, and rejects all Summoners below level 30.
+- [EloSummonerFilter](../blob/master/riotapicrawler/presets/summonerfilters/EloSummonerFilter.java) - predicates Summoners based upon whether their [Rank](../blob/master/riotapicrawler/presets/util/Rank.java) obtained from a [SummonerEloEstimator](../blob/master/riotapicrawler/presets/util/estimators/lib/SummonerEloEstimator) belongs to a [Set](https://docs.oracle.com/javase/7/docs/api/java/util/Set.html) of input "allowed" Ranks. If it does, the Summoner is accepted by the filter, otherwise it's rejected. Refer to [[Estimators Wiki Page|Estimators]] for more information on SummonerEloEstimators.
 
 ## Preset MatchFilters
 - ``AllowAllMatchFilter`` - simply returns true in the predicate for the MatchFilter - accepts any input Match.

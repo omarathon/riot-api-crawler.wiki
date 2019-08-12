@@ -1,12 +1,12 @@
 # Overview
 
-Filters are essential to controlling the movement of the crawler through Matches and Summoners, as well as in restricting the data sent to an ``OutputHandler``.
+Filters are essential to controlling the movement of the crawler through Matches and Summoners, as well as in restricting the data sent to an [OutputHandler](../blob/master/riotapicrawler/src/lib/handler/OutputHandler.java).
 
 There are two main filters:
 - [SummonerFilter](../blob/master/riotapicrawler/src/lib/filter/SummonerFilter.java) - Filters a [Summoner](https://github.com/meraki-analytics/orianna/blob/master/orianna/src/main/java/com/merakianalytics/orianna/types/core/summoner/Summoner.java).
 - [MatchFilter](../blob/master/riotapicrawler/src/lib/filter/MatchFilter.java) - Filters a [Match](https://github.com/meraki-analytics/orianna/blob/master/orianna/src/main/java/com/merakianalytics/orianna/types/core/match/Match.java).
 
-Both SummonerFilters and MatchFilters are GhostFilters(../blob/master/riotapicrawler/src/lib/filter/GhostFilter.java). A GhostFilter is a [MemorisingFilter](../blob/master/riotapicrawler/src/lib/filter/MemorisingFilter.java), which overrides the MemorisingFilter's ``apply`` method to firstly check whether the incoming GhostObject exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
+Both SummonerFilters and MatchFilters are [GhostFilters](../blob/master/riotapicrawler/src/lib/filter/GhostFilter.java). A GhostFilter is a [MemorisingFilter](../blob/master/riotapicrawler/src/lib/filter/MemorisingFilter.java), which overrides the MemorisingFilter's ``apply`` method to firstly check whether the incoming GhostObject exists. If not, it's instantly rejected by the filter, otherwise the filter proceeds to be applied.
 
 # Usage
 

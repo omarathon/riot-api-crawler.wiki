@@ -48,8 +48,8 @@ Contained within [presets/summonerfilters](../blob/master/riotapicrawler/presets
 ## Preset MatchFilters
 - [AllowAllMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/AllowAllMatchFilter.java) - simply returns true in the predicate for the MatchFilter - accepts any input Match.
 - [GameDurationMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/GameDurationMatchFilter.java) - accepts all Matches that are 20 mins or longer, and rejects any Match that has a duration less than 20 mins.
-- [QueueMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/QueueMatchFilter.java) - accepts only Matches that are of one of the accepted ``Queues``, with a given ``Set`` of allowed ``Queue`` objects for ``match.getQueue()`` to match with.
-- [EloMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/EloMatchFilter.java) - Obtains the ``Rank`` of a Match based upon a given ``MatchEloEstimator`` (see the Estimators section of the wiki). Then, only accepts Matches that are of an accepted ``Rank``, where the accepted ``Ranks`` are given as a ``Set`` of ``Rank`` objects.
+- [QueueMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/QueueMatchFilter.java) - accepts only Matches that are of one of the accepted [Queues](https://github.com/meraki-analytics/orianna/blob/master/orianna/src/main/java/com/merakianalytics/orianna/types/common/Queue.java), with a given Set of allowed Queue objects for ``match.getQueue()`` to match with.
+- [EloMatchFilter](../blob/master/riotapicrawler/presets/matchfilters/EloMatchFilter.java) - Obtains the Rank of a Match based upon a given [MatchEloEstimator](../blob/master/riotapicrawler/presets/util/estimators/lib/MatchEloEstimator) (see the [[Estimators Section of the Wiki|Estimators]]). Then, only accepts Matches that are of an accepted Rank, where the accepted Ranks are given as a Set of Rank objects.
 
 
 

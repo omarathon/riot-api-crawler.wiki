@@ -4,6 +4,6 @@
 
 ---
 
-:books: [[Wiki Home|Home]] | _written by Omar Tanner._
+:books: [[Wiki Home|Home]]
 
 ---
